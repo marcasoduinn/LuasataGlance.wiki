@@ -1,6 +1,7 @@
 Welcome to the LuasataGlance wiki!
 
 =Irish Translations=
+[https://luas.ie/luas-gaeilge.html Luas] as Gaeilge - "Tá Luas ag obair chun faisnéis taistil Luas a sheachadadh i nGaeilge. Seiceáil arís go luath." - 12/07/18.
 
 ==External links==
 * [https://www.tearma.ie    tearma   ]
