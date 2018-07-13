@@ -6,7 +6,7 @@ Welcome to the LuasataGlance wiki!
 ==Words and phrases==
 * [http://www.tearma.ie/Search.aspx?term=Light+rail Light rail] - use and agreement of genitive in long phrases
 * [https://www.focloir.ie/ga/dictionary/ei/none None] - ''rud ar bith'' standalone; ''aon cheann'' needs the context of a negative, e.g., ''níl aon duine ann''.
-* [https://www.focloir.ie/ga/dictionary/ei/start Start] (FnG), [https://www.teanglann.ie/ga/eid/start Start] (FGB) - ''tús'' rather than ''tionscnamh''. Also 'tosú'', ''tosach''.
+* [https://www.focloir.ie/ga/dictionary/ei/start Start] (FnG), [https://www.teanglann.ie/ga/eid/start Start] (FGB) - ''tús'' rather than ''tionscnamh''. Also ''tosú'', ''tosach''.
 
 ==External links==
 * [https://www.tearma.ie/     tearma   ] - TEA
