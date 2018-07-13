@@ -3,8 +3,12 @@ Welcome to the LuasataGlance wiki!
 =Irish Translations=
 [https://luas.ie/luas-gaeilge.html Luas] as Gaeilge - "Tá Luas ag obair chun faisnéis taistil Luas a sheachadadh i nGaeilge. Seiceáil arís go luath." - 12/07/18.
 
+==Words and phrases==
+* [http://www.tearma.ie/Search.aspx?term=Light+rail Light rail] - use and agreement of genitive in long phrases
+* [https://www.focloir.ie/ga/dictionary/ei/none None] - ''rud ar bith'' standalone; ''aon cheann'' needs the context of a negative, e.g., ''níl aon duine ann''.
+* [https://www.focloir.ie/ga/dictionary/ei/start Start] (FnG), [https://www.teanglann.ie/ga/eid/start Start] (FGB) - ''tús'' rather than ''tionscnamh''. Also 'tosú'', ''tosach''.
+
 ==External links==
-* [https://www.tearma.ie    tearma   ]
-** [http://www.tearma.ie/Search.aspx?term=Light+rail Light rail]
-* [https://www.teanglann.ie teanglann]
-* [https://www.focloir.ie   foclóir  ]
+* [https://www.tearma.ie/     tearma   ] - TEA
+* [https://www.teanglann.ie/  teanglann] - [https://www.teanglann.ie/ga/fgb/ FGB], [https://www.teanglann.ie/ga/fb/, FB],[https://www.teanglann.ie/ga/eid/ EID]
+* [https://www.focloir.ie/ga/ foclóir  ] - FnG
